@@ -24,16 +24,16 @@ StyleDictionary.registerFormat({
     const common = {
       // base
       baseColor: get('base.white'),
-      // brand / primary  (action/primary-rest → base/brand-800)
-      primaryColor: get('action.primary-rest'),
-      primaryColorHover: get('action.primary-hover'),
+      // brand / primary  (action/primary/rest → base/brand-800)
+      primaryColor: get('action.primary.rest'),
+      primaryColorHover: get('action.primary.hover'),
       primaryColorPressed: get('base.brand.900'),
-      primaryColorSuppl: get('action.primary-hover'),
-      // info → indigo (NOTE: source 'indigo' is actually a blue ramp)
+      primaryColorSuppl: get('action.primary.hover'),
+      // info → blue
       infoColor: get('text.palette.indigo'),
-      infoColorHover: get('palette.indigo.500'),
-      infoColorPressed: get('palette.indigo.700'),
-      infoColorSuppl: get('palette.indigo.500'),
+      infoColorHover: get('palette.blue.500'),
+      infoColorPressed: get('palette.blue.700'),
+      infoColorSuppl: get('palette.blue.500'),
       // success → green (darker steps for white-text contrast)
       successColor: get('states.green.700'),
       successColorHover: get('states.green.600'),
@@ -54,7 +54,7 @@ StyleDictionary.registerFormat({
       textColor1: get('text.primary'),
       textColor2: get('text.secondary'),
       textColor3: get('text.tertiary'),
-      textColorDisabled: get('base.neutral.400'),
+      textColorDisabled: get('base.grey.400'),
       placeholderColor: get('text.tertiary'),
       iconColor: get('icon.secondary'),
       // surfaces
@@ -69,8 +69,8 @@ StyleDictionary.registerFormat({
       // borders & shape
       borderColor: get('border.default'),
       dividerColor: get('border.subtle'),
-      borderRadius: get('corner.sm'),
-      borderRadiusSmall: get('corner.s'),
+      borderRadius: get('corner.corner-sm'),
+      borderRadiusSmall: get('corner.corner-s'),
       // type
       fontFamily: get('font.family.base'),
       fontFamilyMono: get('font.family.mono'),

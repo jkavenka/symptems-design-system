@@ -1,6 +1,6 @@
 {
   "name": "@symptems/design-tokens",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Symptems design system — canonical W3C design tokens with Naive UI, CSS, and JSON exports.",
   "type": "module",
   "files": [

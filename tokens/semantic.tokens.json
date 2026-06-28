@@ -1,76 +1,85 @@
 {
   "icon": {
     "$type": "color",
-    "primary":      { "$value": "{base.neutral.950}" },
-    "secondary":    { "$value": "{base.neutral.500}" },
-    "tertiary":     { "$value": "{base.neutral.400}", "$description": "AUDIT: 2.44:1 — fails AA." },
-    "inverse":      { "$value": "{base.white}" },
+    "primary":      { "$value": "{base.grey.950}" },
+    "secondary":    { "$value": "{base.grey.500}" },
+    "tertiary":     { "$value": "{base.grey.400}" },
+    "inverse":      { "$value": "{base.grey.50}" },
     "brand-strong": { "$value": "{base.brand.900}" },
     "alert-strong": { "$value": "{states.red.500}" },
-    "alert-medium": { "$value": "{states.orange.500}" },
     "success-strong": { "$value": "{states.green.800}" },
     "palette": {
-      "indigo": { "$value": "{palette.indigo.600}" },
+      "indigo": { "$value": "{palette.blue.600}" },
       "orange": { "$value": "{states.orange.500}" }
     }
   },
   "text": {
     "$type": "color",
-    "primary":      { "$value": "{base.neutral.950}" },
-    "secondary":    { "$value": "{base.neutral.500}" },
-    "tertiary":     { "$value": "{base.neutral.400}", "$description": "AUDIT: 2.44:1 — fails AA." },
-    "inverse":      { "$value": "{base.white}" },
+    "primary":      { "$value": "{base.grey.950}" },
+    "secondary":    { "$value": "{base.grey.500}" },
+    "tertiary":     { "$value": "{base.grey.300}" },
+    "inverse":      { "$value": "{base.grey.50}" },
     "brand-strong": { "$value": "{base.brand.900}" },
     "brand-hover":  { "$value": "{base.brand.800}" },
     "alert-medium": { "$value": "{states.red.500}" },
     "success-strong": { "$value": "{states.green.800}" },
     "palette": {
-      "orange": { "$value": "{states.orange.500}", "$description": "AUDIT: 3.56:1 — fails AA as text." },
-      "indigo": { "$value": "{palette.indigo.600}" }
+      "orange": { "$value": "{states.orange.500}" },
+      "indigo": { "$value": "{palette.blue.600}" }
     }
   },
   "surface": {
     "$type": "color",
     "canvas":                { "$value": "{base.white}" },
-    "faint":                 { "$value": "{base.neutral.50}" },
-    "subtle":                { "$value": "{base.neutral.100}" },
-    "neutral":               { "$value": "{base.neutral.200}" },
-    "strong":                { "$value": "{base.neutral.900}" },
+    "faint":                 { "$value": "{base.grey.50}" },
+    "subtle":                { "$value": "{base.grey.100}" },
+    "neutral":               { "$value": "{base.grey.200}" },
+    "strong":                { "$value": "{base.grey.900}" },
     "brand-strong":          { "$value": "{base.brand.800}" },
     "warning-strong":        { "$value": "{states.orange.500}" },
     "overlay-brand-subtle":  { "$value": "{alpha.brand-10}" },
-    "selection-rest":        { "$value": "{base.neutral.100}" },
-    "selection-hover":       { "$value": "{base.brand.100}" },
-    "selection-strong":      { "$value": "{base.brand.200}" }
+    "selection-rest":        { "$value": "{base.grey.100}" },
+    "selection-hover":       { "$value": "{base.brand.100-light}" },
+    "selection-strong":      { "$value": "{base.brand.200-light}" }
   },
   "border": {
     "$type": "color",
-    "default":      { "$value": "{base.neutral.400}", "$description": "AUDIT: 2.44:1 — too faint where structural." },
-    "light":        { "$value": "{base.neutral.300}" },
-    "light-hover":  { "$value": "{base.neutral.400}" },
-    "subtle":       { "$value": "{base.neutral.200}" },
-    "faint":        { "$value": "{base.neutral.100}" },
-    "brand-strong": { "$value": "{base.brand.900}" },
-    "brand-medium": { "$value": "{base.brand.500}" }
+    "default":       { "$value": "{base.grey.400}" },
+    "default-hover": { "$value": "{base.grey.500}" },
+    "light":         { "$value": "{base.grey.300}" },
+    "subtle":        { "$value": "{base.grey.200}" },
+    "faint":         { "$value": "{base.grey.100}" },
+    "brand-strong":  { "$value": "{base.brand.900}" },
+    "brand-medium":  { "$value": "{base.brand.500}" }
   },
   "action": {
     "$type": "color",
-    "primary-rest":   { "$value": "{base.brand.800}" },
-    "primary-hover":  { "$value": "{base.brand.700}" },
-    "consultation-rest":  { "$value": "{states.orange.500}", "$description": "AUDIT: same hue as warning." },
-    "consultation-hover": { "$value": "{states.orange.400}", "$description": "AUDIT: white text 2.65:1 — fails." },
-    "secondary-rest-on-canvas":                 { "$value": "{base.white}" },
-    "secondary-hover-on-canvas":                { "$value": "{base.neutral.50}" },
-    "secondary-neutral-rest-on-canvas":         { "$value": "{base.neutral.50}" },
-    "secondary-neutral-hover-on-canvas":        { "$value": "{base.neutral.100}" },
-    "secondary-neutral-hover-on-subtle":        { "$value": "{base.neutral.200}" },
-    "secondary-invisible-hover-on-canvas":      { "$value": "{base.neutral.100}" }
+    "primary": {
+      "rest":  { "$value": "{base.brand.800}" },
+      "hover": { "$value": "{base.brand.700}" }
+    },
+    "consultation": {
+      "rest":  { "$value": "{states.orange.500}" },
+      "hover": { "$value": "{states.orange.400}" }
+    },
+    "secondary": {
+      "rest-on-canvas":  { "$value": "{base.white}" },
+      "hover-on-canvas": { "$value": "{base.grey.50}" }
+    },
+    "secondary-neutral": {
+      "rest-on-canvas":  { "$value": "{base.grey.50}" },
+      "hover-on-canvas": { "$value": "{base.grey.100}" },
+      "hover-on-subtle": { "$value": "{base.grey.200}" }
+    },
+    "secondary-invisible": {
+      "hover-on-canvas": { "$value": "{base.grey.100}" }
+    }
   },
   "palette": {
-    "red-overlay-light":     { "$value": "{alpha.red-10}", "$type": "color", "$description": "AUDIT: word-order inconsistent vs overlay-indigo-light." },
-    "overlay-indigo-light":  { "$value": "{alpha.indigo-10}" },
-    "overlay-success-light": { "$value": "{alpha.green-10}" },
-    "orange-overlay-light":  { "$value": "{alpha.orange-10}" },
-    "orange-overlay-faint":  { "$value": "{alpha.orange-05}" }
+    "overlay-alert-light":   { "$value": "{alpha.red-10}", "$type": "color" },
+    "overlay-indigo-light":  { "$value": "{alpha.indigo-10}", "$type": "color" },
+    "overlay-success-light": { "$value": "{alpha.green-10}", "$type": "color" },
+    "overlay-orange-light":  { "$value": "{alpha.orange-10}", "$type": "color" },
+    "overlay-orange-faint":  { "$value": "{alpha.orange-05}", "$type": "color" }
   }
 }

@@ -2,29 +2,29 @@
   "base": {
     "$type": "color",
     "brand": {
-      "50":  { "$value": "#e2fff8" },
-      "100": { "$value": "#bdffee" },
-      "200": { "$value": "#85f1de" },
-      "300": { "$value": "#20ddbe", "$description": "Brand identity / logo teal." },
-      "400": { "$value": "#18c9ac" },
-      "500": { "$value": "#15aa92" },
-      "700": { "$value": "#11927c", "$description": "Gap: no brand-600 in source." },
-      "800": { "$value": "#0e7a67", "$description": "Primary action (white text 5.25:1)." },
-      "900": { "$value": "#096253" },
-      "950": { "$value": "#064c40" }
+      "50":        { "$value": "#e3fdf6" },
+      "100-light": { "$value": "#dafbf3" },
+      "200-light": { "$value": "#a8f0e3" },
+      "300-light": { "$value": "#20ddbe", "$description": "Brand identity / logo teal." },
+      "400":       { "$value": "#18c9ac" },
+      "500":       { "$value": "#15aa92" },
+      "700":       { "$value": "#11927c", "$description": "Gap: no brand-600 in source." },
+      "800":       { "$value": "#0e7a67", "$description": "Primary action (white text 5.25:1)." },
+      "900":       { "$value": "#096253" },
+      "950":       { "$value": "#064c40" }
     },
-    "neutral": {
-      "50":  { "$value": "#f7fcfc" },
-      "100": { "$value": "#f2f7f7" },
-      "200": { "$value": "#e1ebe9" },
-      "300": { "$value": "#d3dbda" },
-      "400": { "$value": "#9ea8a7", "$description": "AUDIT: only 2.44:1 on white — fails AA where used as text/border." },
-      "500": { "$value": "#646e6c" },
-      "600": { "$value": "#3d4d4a" },
-      "700": { "$value": "#2e3d3b" },
-      "800": { "$value": "#192422" },
-      "900": { "$value": "#0d1715" },
-      "950": { "$value": "#050a09" }
+    "grey": {
+      "50":  { "$value": "#fafafa" },
+      "100": { "$value": "#f5f5f5" },
+      "200": { "$value": "#e5e5e5" },
+      "300": { "$value": "#c9c9c9" },
+      "400": { "$value": "#a3a3a3" },
+      "500": { "$value": "#737373" },
+      "600": { "$value": "#525252" },
+      "700": { "$value": "#404040" },
+      "800": { "$value": "#262626" },
+      "900": { "$value": "#171717" },
+      "950": { "$value": "#0a0a0a" }
     },
     "white": { "$value": "#ffffff" }
   },
@@ -48,10 +48,10 @@
     },
     "green": {
       "50":  { "$value": "#f0fdf4" },
-      "100": { "$value": "#c9fed2" },
-      "200": { "$value": "#4ef58b" },
-      "300": { "$value": "#29df6b" },
-      "400": { "$value": "#23c25d" },
+      "100": { "$value": "#c9ecd4" },
+      "200": { "$value": "#a3dbb3" },
+      "300": { "$value": "#7dca92" },
+      "400": { "$value": "#54b870" },
       "600": { "$value": "#1ca64e", "$description": "Gap: no green-500 in source." },
       "700": { "$value": "#168b41" },
       "800": { "$value": "#0f7133" },
@@ -61,26 +61,26 @@
   },
   "palette": {
     "$type": "color",
-    "indigo": {
+    "blue": {
       "50":  { "$value": "#eef2ff" },
-      "100": { "$value": "#dbeafe" },
-      "200": { "$value": "#bfdbfe" },
-      "300": { "$value": "#93c5fd" },
-      "400": { "$value": "#60a5fa" },
+      "100": { "$value": "#cfdbfe" },
+      "200": { "$value": "#b0c4fd" },
+      "300": { "$value": "#90adfb" },
+      "400": { "$value": "#6b97f9" },
       "500": { "$value": "#3b82f6" },
       "600": { "$value": "#2563eb" },
       "700": { "$value": "#1d4ed8" },
       "800": { "$value": "#1e40af" },
       "900": { "$value": "#1e3a8a" },
-      "950": { "$value": "#172554", "$description": "AUDIT: actually Tailwind blue, not indigo." }
+      "950": { "$value": "#172554" }
     },
     "lavender": {
       "50":  { "$value": "#f9f6ff" },
       "100": { "$value": "#eee6ff" },
-      "500": { "$value": "#a45dff" }
+      "500": { "$value": "#b380f4" }
     },
     "linen": {
-      "50":  { "$value": "#fcf7f5", "$description": "AUDIT: off-hue (pink-grey) for a gold ramp." },
+      "50":  { "$value": "#faf6ef" },
       "100": { "$value": "#ffecc9" },
       "200": { "$value": "#ffe1a8" },
       "300": { "$value": "#ffd685" },
@@ -91,24 +91,12 @@
       "800": { "$value": "#8c6700" },
       "900": { "$value": "#6a4d01" }
     },
-    "grey": {
-      "50":  { "$value": "#fafafa", "$description": "AUDIT: parallel pure-grey system; prefer base/neutral." },
-      "100": { "$value": "#f5f5f5" },
-      "200": { "$value": "#e5e5e5" },
-      "300": { "$value": "#d4d4d4" },
-      "400": { "$value": "#a3a3a3" },
-      "500": { "$value": "#737373" },
-      "600": { "$value": "#525252" },
-      "700": { "$value": "#404040" },
-      "800": { "$value": "#262626" },
-      "900": { "$value": "#171717" },
-      "950": { "$value": "#0a0a0a" }
-    },
     "ocean": {
       "50":  { "$value": "#e3fbff" },
-      "100": { "$value": "#cdf8ff" },
-      "300": { "$value": "#4be8ff" },
-      "400": { "$value": "#10cae1" },
+      "100": { "$value": "#bfe4eb" },
+      "200": { "$value": "#9bced7" },
+      "300": { "$value": "#75b8c3" },
+      "400": { "$value": "#4ca2b0" },
       "500": { "$value": "#068d9d" }
     }
   },
@@ -118,13 +106,7 @@
     "orange-10": { "$value": "#ea580c1a" },
     "orange-05": { "$value": "#fc79340d" },
     "red-10":    { "$value": "#f74e451a" },
-    "indigo-10": { "$value": "#3b82f61a" },
+    "indigo-10": { "$value": "#3b82f61a", "$description": "Note: still named 'indigo' though palette is now 'blue'." },
     "green-10":  { "$value": "#23c25d1a" }
-  },
-  "legacy": {
-    "$type": "color",
-    "dark":          { "$value": "#0e2b26", "$description": "AUDIT: legacy primitive outside base/brand ramp." },
-    "primary-light": { "$value": "#1fd2b4", "$description": "AUDIT: legacy, near-dup of brand ramp." },
-    "primary-dark":  { "$value": "#21a48e", "$description": "AUDIT: legacy, near-dup of brand ramp." }
   }
 }

@@ -1,11 +1,11 @@
 {
   "corner": {
     "$type": "dimension",
-    "xs": { "$value": "4px" },
-    "s":  { "$value": "8px" },
-    "sm": { "$value": "10px", "$description": "AUDIT: 'sm' sits between 's' (8) and 'm' (12) — non-monotonic naming." },
-    "m":  { "$value": "12px" },
-    "ml": { "$value": "16px" },
-    "l":  { "$value": "20px" }
+    "corner-xs": { "$value": "4px" },
+    "corner-s":  { "$value": "8px" },
+    "corner-sm": { "$value": "10px", "$description": "AUDIT: 'sm' sits between 's' (8) and 'm' (12) — non-monotonic naming." },
+    "corner-m":  { "$value": "12px" },
+    "corner-ml": { "$value": "16px" },
+    "corner-l":  { "$value": "20px" }
   }
 }
