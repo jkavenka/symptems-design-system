@@ -1,0 +1,172 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --corner-xs: 4px;
+  --corner-s: 8px;
+  --corner-sm: 10px; /** AUDIT: 'sm' sits between 's' (8) and 'm' (12) — non-monotonic naming. */
+  --corner-m: 12px;
+  --corner-ml: 16px;
+  --corner-l: 20px;
+  --base-brand-50: #e2fff8;
+  --base-brand-100: #bdffee;
+  --base-brand-200: #85f1de;
+  --base-brand-300: #20ddbe; /** Brand identity / logo teal. */
+  --base-brand-400: #18c9ac;
+  --base-brand-500: #15aa92;
+  --base-brand-700: #11927c; /** Gap: no brand-600 in source. */
+  --base-brand-800: #0e7a67; /** Primary action (white text 5.25:1). */
+  --base-brand-900: #096253;
+  --base-brand-950: #064c40;
+  --base-neutral-50: #f7fcfc;
+  --base-neutral-100: #f2f7f7;
+  --base-neutral-200: #e1ebe9;
+  --base-neutral-300: #d3dbda;
+  --base-neutral-400: #9ea8a7; /** AUDIT: only 2.44:1 on white — fails AA where used as text/border. */
+  --base-neutral-500: #646e6c;
+  --base-neutral-600: #3d4d4a;
+  --base-neutral-700: #2e3d3b;
+  --base-neutral-800: #192422;
+  --base-neutral-900: #0d1715;
+  --base-neutral-950: #050a09;
+  --base-white: #ffffff;
+  --states-orange-400: #fc7934;
+  --states-orange-500: #ea580c;
+  --states-red-50: #fef2f2;
+  --states-red-100: #fee9e6;
+  --states-red-200: #fbbdb5;
+  --states-red-300: #f98d80;
+  --states-red-400: #f74e45;
+  --states-red-500: #d52423;
+  --states-red-700: #a61b1a;
+  --states-red-800: #780f0f;
+  --states-red-900: #4e0707;
+  --states-red-950: #270202;
+  --states-green-50: #f0fdf4;
+  --states-green-100: #c9fed2;
+  --states-green-200: #4ef58b;
+  --states-green-300: #29df6b;
+  --states-green-400: #23c25d;
+  --states-green-600: #1ca64e; /** Gap: no green-500 in source. */
+  --states-green-700: #168b41;
+  --states-green-800: #0f7133;
+  --states-green-900: #095727;
+  --states-green-950: #063f19;
+  --palette-indigo-50: #eef2ff;
+  --palette-indigo-100: #dbeafe;
+  --palette-indigo-200: #bfdbfe;
+  --palette-indigo-300: #93c5fd;
+  --palette-indigo-400: #60a5fa;
+  --palette-indigo-500: #3b82f6;
+  --palette-indigo-600: #2563eb;
+  --palette-indigo-700: #1d4ed8;
+  --palette-indigo-800: #1e40af;
+  --palette-indigo-900: #1e3a8a;
+  --palette-indigo-950: #172554; /** AUDIT: actually Tailwind blue, not indigo. */
+  --palette-lavender-50: #f9f6ff;
+  --palette-lavender-100: #eee6ff;
+  --palette-lavender-500: #a45dff;
+  --palette-linen-50: #fcf7f5; /** AUDIT: off-hue (pink-grey) for a gold ramp. */
+  --palette-linen-100: #ffecc9;
+  --palette-linen-200: #ffe1a8;
+  --palette-linen-300: #ffd685;
+  --palette-linen-400: #ffca5b; /** Brand accent gold. */
+  --palette-linen-500: #ffbe00;
+  --palette-linen-600: #d7a000;
+  --palette-linen-700: #b18300;
+  --palette-linen-800: #8c6700;
+  --palette-linen-900: #6a4d01;
+  --palette-grey-50: #fafafa; /** AUDIT: parallel pure-grey system; prefer base/neutral. */
+  --palette-grey-100: #f5f5f5;
+  --palette-grey-200: #e5e5e5;
+  --palette-grey-300: #d4d4d4;
+  --palette-grey-400: #a3a3a3;
+  --palette-grey-500: #737373;
+  --palette-grey-600: #525252;
+  --palette-grey-700: #404040;
+  --palette-grey-800: #262626;
+  --palette-grey-900: #171717;
+  --palette-grey-950: #0a0a0a;
+  --palette-ocean-50: #e3fbff;
+  --palette-ocean-100: #cdf8ff;
+  --palette-ocean-300: #4be8ff;
+  --palette-ocean-400: #10cae1;
+  --palette-ocean-500: #068d9d;
+  --alpha-brand-10: rgba(32, 221, 190, 0.1);
+  --alpha-orange-10: rgba(234, 88, 12, 0.1);
+  --alpha-orange-05: rgba(252, 121, 52, 0.05);
+  --alpha-red-10: rgba(247, 78, 69, 0.1);
+  --alpha-indigo-10: rgba(59, 130, 246, 0.1);
+  --alpha-green-10: rgba(35, 194, 93, 0.1);
+  --legacy-dark: #0e2b26; /** AUDIT: legacy primitive outside base/brand ramp. */
+  --legacy-primary-light: #1fd2b4; /** AUDIT: legacy, near-dup of brand ramp. */
+  --legacy-primary-dark: #21a48e; /** AUDIT: legacy, near-dup of brand ramp. */
+  --font-family-base: 'Golos Text', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-family-mono: 'Chivo Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500; /** Strongest weight in the system — no 600/bold styles defined. */
+  --font-size-caption-xs: 10px;
+  --font-size-num: 12px; /** Chivo Mono numerics. */
+  --font-size-caption-s: 13px;
+  --font-size-caption-m: 15px;
+  --font-size-base: 17px; /** Body — airy default. */
+  --font-size-title-s: 22px;
+  --font-size-title-m: 32px;
+  --font-line-height-base: 1.2; /** AUDIT: 120% is tight for body/caption reading. */
+  --font-line-height-num: 1.35;
+  --font-letter-spacing-caps: 0.03em; /** Chivo Mono caps styles. */
+  --palette-red-overlay-light: var(--alpha-red-10); /** AUDIT: word-order inconsistent vs overlay-indigo-light. */
+  --palette-overlay-indigo-light: var(--alpha-indigo-10);
+  --palette-overlay-success-light: var(--alpha-green-10);
+  --palette-orange-overlay-light: var(--alpha-orange-10);
+  --palette-orange-overlay-faint: var(--alpha-orange-05);
+  --icon-primary: var(--base-neutral-950);
+  --icon-secondary: var(--base-neutral-500);
+  --icon-tertiary: var(--base-neutral-400); /** AUDIT: 2.44:1 — fails AA. */
+  --icon-inverse: var(--base-white);
+  --icon-brand-strong: var(--base-brand-900);
+  --icon-alert-strong: var(--states-red-500);
+  --icon-alert-medium: var(--states-orange-500);
+  --icon-success-strong: var(--states-green-800);
+  --icon-palette-indigo: var(--palette-indigo-600);
+  --icon-palette-orange: var(--states-orange-500);
+  --text-primary: var(--base-neutral-950);
+  --text-secondary: var(--base-neutral-500);
+  --text-tertiary: var(--base-neutral-400); /** AUDIT: 2.44:1 — fails AA. */
+  --text-inverse: var(--base-white);
+  --text-brand-strong: var(--base-brand-900);
+  --text-brand-hover: var(--base-brand-800);
+  --text-alert-medium: var(--states-red-500);
+  --text-success-strong: var(--states-green-800);
+  --text-palette-orange: var(--states-orange-500); /** AUDIT: 3.56:1 — fails AA as text. */
+  --text-palette-indigo: var(--palette-indigo-600);
+  --surface-canvas: var(--base-white);
+  --surface-faint: var(--base-neutral-50);
+  --surface-subtle: var(--base-neutral-100);
+  --surface-neutral: var(--base-neutral-200);
+  --surface-strong: var(--base-neutral-900);
+  --surface-brand-strong: var(--base-brand-800);
+  --surface-warning-strong: var(--states-orange-500);
+  --surface-overlay-brand-subtle: var(--alpha-brand-10);
+  --surface-selection-rest: var(--base-neutral-100);
+  --surface-selection-hover: var(--base-brand-100);
+  --surface-selection-strong: var(--base-brand-200);
+  --border-default: var(--base-neutral-400); /** AUDIT: 2.44:1 — too faint where structural. */
+  --border-light: var(--base-neutral-300);
+  --border-light-hover: var(--base-neutral-400);
+  --border-subtle: var(--base-neutral-200);
+  --border-faint: var(--base-neutral-100);
+  --border-brand-strong: var(--base-brand-900);
+  --border-brand-medium: var(--base-brand-500);
+  --action-primary-rest: var(--base-brand-800);
+  --action-primary-hover: var(--base-brand-700);
+  --action-consultation-rest: var(--states-orange-500); /** AUDIT: same hue as warning. */
+  --action-consultation-hover: var(--states-orange-400); /** AUDIT: white text 2.65:1 — fails. */
+  --action-secondary-rest-on-canvas: var(--base-white);
+  --action-secondary-hover-on-canvas: var(--base-neutral-50);
+  --action-secondary-neutral-rest-on-canvas: var(--base-neutral-50);
+  --action-secondary-neutral-hover-on-canvas: var(--base-neutral-100);
+  --action-secondary-neutral-hover-on-subtle: var(--base-neutral-200);
+  --action-secondary-invisible-hover-on-canvas: var(--base-neutral-100);
+}

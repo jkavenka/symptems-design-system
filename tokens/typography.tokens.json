@@ -1,0 +1,33 @@
+{
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "base": { "$value": "Golos Text, -apple-system, Segoe UI, Roboto, sans-serif" },
+      "mono": { "$value": "Chivo Mono, ui-monospace, SFMono-Regular, Menlo, monospace" }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "medium":  { "$value": 500, "$description": "Strongest weight in the system — no 600/bold styles defined." }
+    },
+    "size": {
+      "$type": "dimension",
+      "caption-xs": { "$value": "10px" },
+      "num":        { "$value": "12px", "$description": "Chivo Mono numerics." },
+      "caption-s":  { "$value": "13px" },
+      "caption-m":  { "$value": "15px" },
+      "base":       { "$value": "17px", "$description": "Body — airy default." },
+      "title-s":    { "$value": "22px" },
+      "title-m":    { "$value": "32px" }
+    },
+    "lineHeight": {
+      "$type": "number",
+      "base": { "$value": 1.2, "$description": "AUDIT: 120% is tight for body/caption reading." },
+      "num":  { "$value": 1.35 }
+    },
+    "letterSpacing": {
+      "$type": "dimension",
+      "caps": { "$value": "0.03em", "$description": "Chivo Mono caps styles." }
+    }
+  }
+}

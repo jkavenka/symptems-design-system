@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Symptems — Design System Preview (v0.1.0, from Figma)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Chivo+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="build/css/variables.css" />
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--surface-canvas); color: var(--text-primary);
+    font-family: var(--font-family-base); font-size: var(--font-size-base);
+    line-height: var(--font-line-height-base, 1.2);
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 48px 24px; }
+  header h1 { font-weight: 500; font-size: var(--font-size-title-m, 32px); margin: 0 0 4px; }
+  header p { color: var(--text-secondary); margin: 0 0 6px; }
+  .note { color: var(--text-tertiary); font-size: var(--font-size-caption-s, 13px); }
+  h2 { font-weight: 500; font-size: var(--font-size-title-s, 22px); margin: 44px 0 16px; }
+  .grid { display: grid; gap: 16px; }
+  .swatches { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .swatch { border-radius: var(--corner-sm, 10px); overflow: hidden; border: 1px solid var(--border-subtle); background: var(--surface-canvas); }
+  .chip { height: 70px; }
+  .swatch .meta { padding: 9px 11px; font-size: var(--font-size-caption-s, 13px); }
+  .swatch .meta b { display:block; font-weight: 500; }
+  .swatch .meta span { color: var(--text-tertiary); }
+  .card { background: var(--surface-canvas); border: 1px solid var(--border-subtle); border-radius: var(--corner-m, 12px); padding: 24px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  button { font-family: inherit; font-size: var(--font-size-base); font-weight: 500; height: 38px; padding: 0 18px; border-radius: var(--corner-sm, 10px); border: 1px solid transparent; cursor: pointer; }
+  .btn-primary { background: var(--action-primary-rest); color: #fff; }
+  .btn-primary:hover { background: var(--action-primary-hover); }
+  .btn-accent { background: var(--palette-linen-400); color: var(--text-primary); }
+  .btn-ghost { background: var(--action-secondary-rest-on-canvas); color: var(--action-primary-rest); border-color: var(--border-light); }
+  input { font-family: inherit; font-size: var(--font-size-base); height: 38px; padding: 0 14px; border-radius: var(--corner-sm, 10px); border: 1px solid var(--border-light); background: var(--surface-canvas); color: var(--text-primary); min-width: 240px; }
+  input::placeholder { color: var(--text-tertiary); }
+  .tag { display:inline-block; padding: 3px 12px; border-radius: 999px; font-size: var(--font-size-caption-s, 13px); font-weight: 500; }
+  .tag-success { background: var(--overlay-success-light, #23c25d1a); color: var(--text-success-strong); }
+  .tag-warning { background: var(--palette-orange-overlay-light, #ea580c1a); color: var(--surface-warning-strong); }
+  .tag-error   { background: var(--palette-red-overlay-light, #f74e451a); color: var(--text-alert-medium); }
+  .num { font-family: var(--font-family-mono); font-size: var(--font-size-num, 12px); color: var(--text-secondary); }
+  .type-row { display:flex; align-items:baseline; gap:16px; padding:8px 0; border-bottom:1px solid var(--border-subtle); }
+  .type-row span.label { color: var(--text-tertiary); font-size: 13px; min-width: 56px; }
+  .dot { width:14px; height:14px; border-radius:50%; display:inline-block; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface-canvas); border-radius: var(--corner-sm); overflow: hidden; border: 1px solid var(--border-subtle); }
+  th { text-align:left; background: var(--surface-subtle); color: var(--text-secondary); font-weight: 500; padding: 12px 16px; font-size: 13px; }
+  td { padding: 14px 16px; border-top: 1px solid var(--border-subtle); }
+  .muted { color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Symptems</h1>
+    <p>Design system v0.1.0 — generated as-is from the Figma library.</p>
+    <p class="note">Cool neutrals shown (current Figma direction). A warm branch is pending. Driven by <code>build/css/variables.css</code>.</p>
+  </header>
+
+  <h2>Brand</h2>
+  <div class="grid swatches">
+    <div class="swatch"><div class="chip" style="background:var(--base-brand-300)"></div><div class="meta"><b>Identity</b><span>#20DDBE · brand-300</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--action-primary-rest)"></div><div class="meta"><b>Primary action</b><span>#0E7A67 · 5.25:1</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--action-primary-hover)"></div><div class="meta"><b>Primary hover</b><span>#11927C</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--palette-linen-400)"></div><div class="meta"><b>Accent gold</b><span>#FFCA5B · dark text</span></div></div>
+  </div>
+
+  <h2>Neutrals (cool)</h2>
+  <div class="grid swatches">
+    <div class="swatch"><div class="chip" style="background:var(--base-neutral-50); border-bottom:1px solid var(--border-subtle)"></div><div class="meta"><b>neutral-50</b><span>#F7FCFC</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--base-neutral-200)"></div><div class="meta"><b>neutral-200</b><span>#E1EBE9</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--base-neutral-400)"></div><div class="meta"><b>neutral-400</b><span>#9EA8A7 · AA-risk</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--base-neutral-500)"></div><div class="meta"><b style="color:#fff">neutral-500</b><span style="color:#ddd">#646E6C</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--text-primary)"></div><div class="meta"><b style="color:#fff">text primary</b><span style="color:#ccc">#050A09</span></div></div>
+  </div>
+
+  <h2>Feedback</h2>
+  <div class="row" style="gap:24px">
+    <span><span class="dot" style="background:var(--text-success-strong)"></span> Success</span>
+    <span><span class="dot" style="background:var(--surface-warning-strong)"></span> Warning / Consultation</span>
+    <span><span class="dot" style="background:var(--text-alert-medium)"></span> Error</span>
+    <span><span class="dot" style="background:var(--text-palette-indigo)"></span> Info</span>
+  </div>
+
+  <h2>Type — Golos Text + Chivo Mono</h2>
+  <div class="card">
+    <div class="type-row"><span class="label">32</span><span style="font-size:32px;font-weight:500">Patient overview</span></div>
+    <div class="type-row"><span class="label">22</span><span style="font-size:22px;font-weight:500">Consultation summary</span></div>
+    <div class="type-row"><span class="label">17</span><span style="font-size:17px">Body — lab results trend stable over the last three visits.</span></div>
+    <div class="type-row" style="border:none"><span class="label">12</span><span class="num">RDV 10:30 · CNS 1990&nbsp;0512&nbsp;34567</span></div>
+  </div>
+
+  <h2>Components</h2>
+  <div class="card grid" style="gap:24px">
+    <div class="row">
+      <button class="btn-primary">Nouvelle consultation</button>
+      <button class="btn-accent">Marquer aujourd’hui</button>
+      <button class="btn-ghost">Annuler</button>
+    </div>
+    <div class="row">
+      <input placeholder="Rechercher patient…" />
+      <span class="tag tag-success">Stable</span>
+      <span class="tag tag-warning">Suivi</span>
+      <span class="tag tag-error">Critique</span>
+    </div>
+    <table>
+      <thead><tr><th>Patient</th><th>Spécialité</th><th>Dernière visite</th><th>Statut</th></tr></thead>
+      <tbody>
+        <tr><td>A. Dubois</td><td class="muted">Cardiologie</td><td class="num">12 Jun 2026</td><td><span class="tag tag-success">Stable</span></td></tr>
+        <tr><td>M. Weber</td><td class="muted">Endocrinologie</td><td class="num">03 Jun 2026</td><td><span class="tag tag-warning">Suivi</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="note" style="margin-top:44px">In the real app these inherit the identical values via <code>build/naive/theme-overrides.ts</code> on <code>&lt;n-config-provider&gt;</code>.</p>
+</div>
+</body>
+</html>

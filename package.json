@@ -1,0 +1,21 @@
+{
+  "name": "@symptems/design-tokens",
+  "version": "0.1.0",
+  "description": "Symptems design system — canonical W3C design tokens with Naive UI, CSS, and JSON exports.",
+  "type": "module",
+  "files": [
+    "build",
+    "tokens"
+  ],
+  "exports": {
+    "./naive": "./build/naive/theme-overrides.ts",
+    "./css": "./build/css/variables.css",
+    "./json": "./build/json/tokens.json"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.3.0"
+  }
+}
