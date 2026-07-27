@@ -2,6 +2,66 @@
 
 All notable changes to `@symptems/design-tokens`. Follows semver.
 
+## [0.3.0] — tag colours + Figma library sync
+
+Adds the new **tag** colour set and syncs the rest of the current Figma library.
+Contains **breaking renames** — see *Migration* below. (Breaking = minor bump per
+pre-1.0 semver.)
+
+### Added — non-breaking
+- **Tag surfaces (20):** `surface/tag/<colour>-{light,medium}` for `blue`, `dark`,
+  `flamingo`, `green`, `grey`, `lavender`, `linen`, `ocean`, `orange`, `red`.
+  CSS: `--surface-tag-blue-light` … `--surface-tag-red-medium`. Each aliases an
+  existing primitive (no new raw colours baked into components).
+- **New primitive family `palette/flamingo`:** `50 #ffeffb`, `100 #ffd8f6`,
+  `500 #d36a88` (backs the flamingo tag + icon).
+- **`states/orange` light steps:** added `50 #fff0e3`, `100 #ffdebd`,
+  `200 #ffb87a`, `300 #ff8c49` (previously only `400/500`).
+- **`icon/palette` expanded:** new `blue-default`, `flamingo-default`,
+  `lavender-default`, `linen-default`, `linen-strong`, `ocean-default`.
+- **`icon/disabled`** → `{base.grey.300}` (`--icon-disabled`).
+
+### Changed — value retunes (same names, colour shifts only)
+Verify anything pinned to these primitives; the tag light/medium tints depend on them.
+- `palette/blue/100` `#cfdbfe → #d8e2fe`
+- `palette/lavender/50` `#f9f6ff → #f5f0ff`
+- `palette/ocean/100` `#bfe4eb → #cbecf2`
+- `states/green/50` `#f0fdf4 → #ebfcf0`
+- `states/green/100` `#c9ecd4 → #d3f5dd`
+
+### Migration — BREAKING (rename only; values unchanged)
+Search-and-replace in consuming code. Old token → new token:
+
+| Old | New |
+| --- | --- |
+| `palette/overlay-alert-light` | `surface/overlay/alert-light` |
+| `palette/overlay-indigo-light` | `surface/overlay/indigo-light` |
+| `palette/overlay-success-light` | `surface/overlay/success-light` |
+| `palette/overlay-orange-light` | `surface/overlay/orange-light` |
+| `palette/overlay-orange-faint` | `surface/overlay/orange-faint` |
+| `icon/palette/indigo` | `icon/palette/indigo-default` |
+| `icon/palette/orange` | `icon/palette/orange-default` |
+
+CSS custom-property equivalents:
+
+| Old CSS var | New CSS var |
+| --- | --- |
+| `--palette-overlay-alert-light` | `--surface-overlay-alert-light` |
+| `--palette-overlay-indigo-light` | `--surface-overlay-indigo-light` |
+| `--palette-overlay-success-light` | `--surface-overlay-success-light` |
+| `--palette-overlay-orange-light` | `--surface-overlay-orange-light` |
+| `--palette-overlay-orange-faint` | `--surface-overlay-orange-faint` |
+| `--icon-palette-indigo` | `--icon-palette-indigo-default` |
+| `--icon-palette-orange` | `--icon-palette-orange-default` |
+
+The whole `palette/*` semantic group is gone (its only members were the overlays,
+now under `surface/overlay/*`). Naive theme keys and `build/json/tokens.json`
+paths follow the same rename.
+
+### Not changed
+- Radii (`corner/*`) — Figma serialises them differently now, but values are
+  identical, so `dimension.tokens.json` is untouched.
+
 ## [0.2.0] — sync to updated Figma library
 
 Regenerated as-is from the current Figma library (no fixes added by hand). This

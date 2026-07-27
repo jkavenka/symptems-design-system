@@ -31,6 +31,10 @@
   "states": {
     "$type": "color",
     "orange": {
+      "50":  { "$value": "#fff0e3" },
+      "100": { "$value": "#ffdebd" },
+      "200": { "$value": "#ffb87a" },
+      "300": { "$value": "#ff8c49" },
       "400": { "$value": "#fc7934" },
       "500": { "$value": "#ea580c" }
     },
@@ -47,8 +51,8 @@
       "950": { "$value": "#270202" }
     },
     "green": {
-      "50":  { "$value": "#f0fdf4" },
-      "100": { "$value": "#c9ecd4" },
+      "50":  { "$value": "#ebfcf0" },
+      "100": { "$value": "#d3f5dd" },
       "200": { "$value": "#a3dbb3" },
       "300": { "$value": "#7dca92" },
       "400": { "$value": "#54b870" },
@@ -63,7 +67,7 @@
     "$type": "color",
     "blue": {
       "50":  { "$value": "#eef2ff" },
-      "100": { "$value": "#cfdbfe" },
+      "100": { "$value": "#d8e2fe" },
       "200": { "$value": "#b0c4fd" },
       "300": { "$value": "#90adfb" },
       "400": { "$value": "#6b97f9" },
@@ -75,9 +79,14 @@
       "950": { "$value": "#172554" }
     },
     "lavender": {
-      "50":  { "$value": "#f9f6ff" },
+      "50":  { "$value": "#f5f0ff" },
       "100": { "$value": "#eee6ff" },
       "500": { "$value": "#b380f4" }
+    },
+    "flamingo": {
+      "50":  { "$value": "#ffeffb" },
+      "100": { "$value": "#ffd8f6" },
+      "500": { "$value": "#d36a88", "$description": "Flamingo tag / icon accent." }
     },
     "linen": {
       "50":  { "$value": "#faf6ef" },
@@ -93,7 +102,7 @@
     },
     "ocean": {
       "50":  { "$value": "#e3fbff" },
-      "100": { "$value": "#bfe4eb" },
+      "100": { "$value": "#cbecf2" },
       "200": { "$value": "#9bced7" },
       "300": { "$value": "#75b8c3" },
       "400": { "$value": "#4ca2b0" },
